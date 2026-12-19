@@ -1,0 +1,7 @@
+# A weekend trip. '*' = split between everyone; name:2 = double share.
+payer,amount,participants,note
+ana,120.00,*,cabin deposit
+ben,45.30,*,groceries
+cara,60,ana;cara,museum tickets
+dev,33.33,ben;cara;dev,taxi
+ana,90,ben:2;dev,fuel (ben drove twice as far)
